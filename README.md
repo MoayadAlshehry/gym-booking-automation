@@ -17,19 +17,19 @@ An automated Selenium script that navigates a gym booking portal to automaticall
 
 ## Installation
 1. Clone the repository:
-   `ash
+   ````bash
    git clone https://github.com/MoayadAlshehry/gym-booking-automation.git
    cd gym-booking-automation
    `
 2. Install dependencies:
-   `ash
+   ````bash
    pip install -r requirements.txt
    `
 3. Open main.py and replace the placeholder variables (YOUR_EMAIL_HERE, YOUR_PASSWORD_HERE) with your actual gym account credentials.
 
 ## Usage
 Run the script to automatically navigate and book your classes:
-`ash
+````bash
 python main.py
 `
 
