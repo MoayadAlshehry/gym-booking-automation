@@ -1,50 +1,49 @@
 # Gym Booking Automation
 
 ## Description
-An automated Selenium script that navigates a gym booking portal to automatically secure class reservations. It logs in, identifies available classes for specific days and times, and books them or joins the waitlist if full.
+Selenium browser automation script for reserving gym class slots.
 
 ## Features
-- Automated login process.
-- Intelligent scheduling: Targets specific class times (e.g., Tuesday/Thursday at 6:00 PM).
-- Dynamic booking: Books the class or joins the waitlist depending on availability.
-- Verification system: Checks the 'My Bookings' page to confirm success.
-- Secure credential management via .env.
+- Automated portal login
+- Targets specific schedules
+- Validates bookings
 
 ## Technologies
 - Python 3.x
-- selenium for browser automation and interaction.
-
+- selenium
 
 ## Installation
 1. Clone the repository:
-   ````bash
+   ```bash
    git clone https://github.com/MoayadAlshehry/gym-booking-automation.git
    cd gym-booking-automation
-   `
+   ```
 2. Install dependencies:
-   ````bash
+   ```bash
    pip install -r requirements.txt
-   `
-3. Open main.py and replace the placeholder variables (YOUR_EMAIL_HERE, YOUR_PASSWORD_HERE) with your actual gym account credentials.
+   ```
+3. Open configuration in main file and update credentials:
+   ```python
+   main.py
+ACCOUNT_EMAIL = "YOUR_EMAIL_HERE"
+   ```
 
 ## Usage
-Run the script to automatically navigate and book your classes:
-````bash
+Run the application:
+```bash
 python main.py
-`
+```
 
 ## Project Structure
-- main.py: The main automation script.
-
+- `main.py`: Source module/asset.
+- `requirements.txt`: Source module/asset.
+- `LICENSE`: MIT License.
 
 ## Requirements
 - Python 3.9+
-- Google Chrome Browser installed on your system.
 
 ## Future Improvements
-- Headless browser execution for running on a remote server.
-- Support for dynamically selecting class times via command-line arguments.
-- Email/Discord notifications upon successful booking.
+- Maintenance and enhancement updates.
 
 ## License
 This project is licensed under the MIT License.
