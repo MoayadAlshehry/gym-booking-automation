@@ -14,19 +14,19 @@ Selenium browser automation script for reserving gym class slots.
 
 ## Installation
 1. Clone the repository:
-   ```bash
+```bash
    git clone https://github.com/MoayadAlshehry/gym-booking-automation.git
    cd gym-booking-automation
-   ```
+```
 2. Install dependencies:
-   ```bash
+```bash
    pip install -r requirements.txt
-   ```
+```
 3. Open configuration in main file and update credentials:
-   ```python
+```python
    main.py
 ACCOUNT_EMAIL = "YOUR_EMAIL_HERE"
-   ```
+```
 
 ## Usage
 Run the application:
