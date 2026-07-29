@@ -18,7 +18,7 @@ An automated Selenium script that navigates a gym booking portal to automaticall
 ## Installation
 1. Clone the repository:
    `ash
-   git clone https://github.com/yourusername/gym-booking-automation.git
+   git clone https://github.com/MoayadAlshehry/gym-booking-automation.git
    cd gym-booking-automation
    `
 2. Install dependencies:
@@ -35,7 +35,7 @@ python main.py
 
 ## Project Structure
 - main.py: The main automation script.
-- .env: Environment variables configuration.
+
 
 ## Requirements
 - Python 3.9+
